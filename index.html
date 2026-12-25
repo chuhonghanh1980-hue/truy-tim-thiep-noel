@@ -1,0 +1,4 @@
+var ss = SpreadsheetApp.openById('1Uu_nMhAOtsWRBU9N57sQLuNVYhC7OwA8PgzYfef8rIQ');
+var sheet = ss.getSheets().filter(function(s) {
+  return s.getSheetId() === 362076238;
+})[0] || ss.getSheetByName('kết quả') || ss.insertSheet('kết quả');
